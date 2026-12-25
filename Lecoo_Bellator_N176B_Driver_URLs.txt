@@ -1,0 +1,57 @@
+Lecoo Bellator N176B  |  Zhan 7000, Intel edition
+Official Windows driver downloads  |  Lenovo article 430829
+
+DIRECT DRIVER DOWNLOADS  |  11 EXE files
+
+Intel Chipset  |  intel_chipset_10.1.46.5.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F625eb23e1a87b82f99e8d29aab6285a0-1794545512567.exe&name=intel_chipset_10.1.46.5.exe
+
+Intel HID Event Filter  |  intel_hid_2.2.2.17.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F93ac316b7d803f8358a350c5f17da2d3-1794545527489.exe&name=intel_hid_2.2.2.17.exe
+
+Intel Serial IO  |  intel_serialio_30.100.2531.31.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F58d6b9c0abee3a1c95980e894847fd5f-1794545544384.exe&name=intel_serialio_30.100.2531.31.exe
+
+Intel Smart Sound Technology (SST)  |  intel_isst_10.29.0.12389.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2Ffa656d98d7e7b4eacf2f9b3ace6a0c7a-1794545571764.exe&name=intel_isst_10.29.0.12389.exe
+
+Intel Management Engine (ME)  |  intel_me_2540.8.7.0.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F12e9a2dab37a530390482b42c4d1387b-1794545588611.exe&name=intel_me_2540.8.7.0.exe
+
+Intel Dynamic Tuning Technology (DTT)  |  intel_dtt_9.0.11911.64898.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F31d6d90efad6e4eb21846856a4d8fd4c-1794547992065.exe&name=intel_dtt_9.0.11911.64898.exe
+
+Intel Gaussian & Neural Accelerator (GNA)  |  intel_gna_3.5.0.1611.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2Fb8444d89cda95c914164f78fa681f87c-1794548022037.exe&name=intel_gna_3.5.0.1611.exe
+
+Senary Audio  |  senary_audio_3.48.109.0.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F71d26d6cce15b0ed46a6f4f6a5805b44-1794548038573.exe&name=senary_audio_3.48.109.0.exe
+
+Realtek Wi-Fi  |  realtek_wlan_6001.15.163.0.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F7f83da4369e59103c22fa270117860b2-1794548061510.exe&name=realtek_wlan_6001.15.163.0.exe
+
+Realtek Bluetooth  |  realtek_bt_18.4038.2509.1901.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2Ffd3931f18e18495591ad3b84f3fbb0e2-1794548094191.exe&name=realtek_bt_18.4038.2509.1901.exe
+
+Realtek Ethernet  |  realtek_lan_1168.28.50.1224.exe
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F67afd3e00cc4cb8ccf5ebeb073a9e6a0-1794548111420.exe&name=realtek_lan_1168.28.50.1224.exe
+
+GRAPHICS DRIVERS  |  2 Lenovo Filez pages
+Open each link and select Download to get the named installer.
+
+NVIDIA graphics  |  nvidia_vga_32.0.15.9254.exe
+https://console.box.lenovo.com/l/VHjd0k
+
+Intel integrated graphics  |  intel_vga_32.0.101.7085.exe
+https://console.box.lenovo.com/l/NJiCSP
+
+OPTIONAL UTILITY  |  Direct ZIP download
+
+Bellator Control Center  |  BellatorConsole_Setup_V1.1.5.zip
+https://chinakb.lenovo.com.cn/chinakb/prod-api/file/downloadFile?key=uniko%2FFILE%2F99c73605c4a7e17819fccc3495a5c3f3-1769677128147.zip&name=BellatorConsole_Setup_V1.1.5.zip
+
+The Smart Sound and Control Center downloads timed out during testing.
+Lenovo lists both links for this model.
+
+OFFICIAL MODEL PAGE
+https://iknow.lenovo.com.cn/app/detail/430829
